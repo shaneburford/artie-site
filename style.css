@@ -104,7 +104,7 @@ nav .brand img{width:3rem;height:auto;flex:none}
 @media (prefers-color-scheme:dark){.app-icon:not(.initial){box-shadow:0 0 0 1px rgba(242,237,228,.28)}}
 
 .shots{display:flex;gap:var(--space-4);overflow-x:auto;scroll-snap-type:x mandatory;padding:var(--space-1) 0 var(--space-4);margin-top:var(--space-4);-webkit-overflow-scrolling:touch}
-.shots img{flex:none;width:15rem;max-width:70vw;height:auto;border-radius:22px;scroll-snap-align:start;background:var(--navy)}
+.shots img{flex:none;width:15rem;max-width:70vw;height:auto;border-radius:22px;scroll-snap-align:start;background:var(--sand)}
 .shots:focus-visible{outline:3px solid var(--accent-ink);outline-offset:4px;border-radius:8px}
 .shots-note{margin-top:var(--space-1);font-size:.875rem}
 .info{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:var(--space-3);margin:var(--space-4) 0 0}
