@@ -28,7 +28,7 @@
 
 <section id="privacy" class="doc">
 <h2>Privacy policy</h2>
-<p class="date">Last updated 11 December 2026</p>
+<p class="date">Last updated 15 December 2026</p>
 <h3>Who we are</h3>
 <p>Meal Pad is a recipe, meal-planning and shared shopping-list app for households. It is published by Artie, Melbourne, Australia (“we”, “us”). This policy explains the kinds of personal information Meal Pad may collect, why, who it may be shared with and the choices you have. It covers the Meal Pad apps for iPhone and Android and this page.</p>
 <p>We aim to handle personal information in line with the Privacy Act 1988 (Cth) and the Australian Privacy Principles. Questions: <a href="mailto:hello@hiartie.io">hello@hiartie.io</a>.</p>
@@ -41,18 +41,20 @@
 <li><strong>Cooking preferences:</strong> your quiz answers, for example how many people you cook for, shopping days, cooking time, cuisines, dislikes, budget, and calorie and protein targets.</li>
 <li><strong>Allergies and diets (health information):</strong> food allergies, intolerances and dietary needs you choose to enter for yourself or for other members of your household. This is sensitive information under the Privacy Act, so we ask for your consent and use it for meal-planning features, for example checking recipes and planning menus.</li>
 <li><strong>Guests:</strong> when you plan an event, for example the number of guests, how many have particular allergies or diets, and any notes you add about them.</li>
-<li><strong>Recipes and links:</strong> recipes you save, write, change or import from a link.</li>
+<li><strong>Recipes and links:</strong> recipes you save, write, change or import from a link. When you add a recipe from a link, Meal Pad fetches that one page, takes the recipe’s details (for example its ingredients, amounts, times and serves) and writes the method in its own words. It keeps the site’s name and a link to the original recipe, not the page itself (see <a href="#bot">How Meal Pad reads recipe pages</a>).</li>
+<li><strong>Dishes you ask for:</strong> when you ask for a dish, for example “waffles”, Meal Pad sends what you type to Google’s Gemini API to make recipes. Meal Pad saves the recipes with a short dish name, not what you typed, and doesn’t show other members who asked.</li>
 <li><strong>Photos:</strong> photos you add to your own recipes are stored in Meal Pad’s storage for your household. Photos the app only reads, for example a cookbook page or a dish, are sent to Google’s Gemini API to read them and are not kept by Meal Pad (see “AI features and Google Gemini”).</li>
-<li><strong>Meal images:</strong> a recipe may show an image made by Google’s Gemini image model from the recipe’s name and main ingredients, or an image from the recipe’s web page when you add it from a link. These are illustrations, not photos of the dish as you will cook it.</li>
+<li><strong>Meal images:</strong> a recipe may show an image made by Google’s Gemini image model from the recipe’s name and main ingredients, including recipes added from a link. Meal Pad doesn’t copy images from recipe websites. These are illustrations, not photos of the dish as you will cook it.</li>
 <li><strong>Shopping list and events:</strong> for example list items, who added them, and the events you plan.</li>
 <li><strong>Chat:</strong> messages you send to the in-app assistant and its replies. If you talk to the chat, your phone turns your speech into text and only the text is sent; we don’t receive a recording of your voice.</li>
+<li><strong>Read-aloud voice (Wren):</strong> when Meal Pad reads a recipe’s steps aloud in Voice mode, it sends the step text to Google’s Gemini API to make the voice. Wren is an AI voice made with Google. Chat replies, answers about ingredients and timer names are read by your phone’s own voice and aren’t sent for this. The audio is kept only on your phone and is cleared when you sign out or delete your account.</li>
 <li><strong>Meal plan, ratings and activity in the app:</strong> for example the meals planned for each day, recipes you heart and how you rated a meal (Loved, Fine or Never again), used to plan your week and rank suggestions.</li>
 <li><strong>Reminders and notifications:</strong> for example whether reminders are on, the time you chose and your phone’s time zone. If you allow notifications, we keep your device’s push notification token so we can tell you about household join requests and new members.</li>
 <li><strong>Messages to us:</strong> what you send when you contact us.</li>
 </ul>
 <p><strong>Information collected automatically</strong></p>
 <ul>
-<li><strong>Technical information:</strong> our hosting providers may keep standard request logs, for example IP address, time and the request made, for security and to fix problems.</li>
+<li><strong>Technical information:</strong> our hosting providers may keep standard request logs, for example IP address, time and the request made, for security and to fix problems. Meal Pad’s own server logs record only fixed error codes and counts, not what you type, your recipes, AI replies, voice audio or the pages you import.</li>
 </ul>
 <p>At the time of writing, the Meal Pad app doesn’t use third-party analytics, advertising or crash-reporting tools, and doesn’t collect your location, contacts or advertising identifiers. If that changes, we will update this policy. This website counts page visits with Cloudflare Web Analytics, without cookies; see the <a href="/privacy/">website privacy policy</a>.</p>
 <p>Meal Pad needs an account, so you can’t use it anonymously. You can limit what you share, for example by using Hide My Email or leaving optional questions blank.</p>
@@ -63,7 +65,7 @@
 <ul>
 <li>running the app, for example signing you in and keeping your household’s plan, list, recipes and events in sync for its members;</li>
 <li>suggesting and checking recipes, for example using your preferences, allergies, diets and shopping list;</li>
-<li>providing AI features, for example reading recipes from photos and links, changing recipes, planning your week and events, and answering in chat;</li>
+<li>providing AI features, for example reading recipes from photos and links, making recipes for a dish you ask for, changing recipes, planning your week and events, answering in chat and reading recipe steps aloud;</li>
 <li>sending reminders and notifications you’ve switched on;</li>
 <li>keeping the app secure, preventing misuse, fixing problems and improving Meal Pad;</li>
 <li>replying when you contact us, and meeting our legal obligations.</li>
@@ -71,25 +73,26 @@
 <p>We don’t sell your personal information or use it for third-party advertising.</p>
 <h3>AI features and Google Gemini</h3>
 <p>Many Meal Pad features use Google’s Gemini models through Google’s paid Gemini API, under a billing-enabled Google Cloud account. Google acts as our service provider for this.</p>
-<p><strong>What may be sent.</strong> When you use an AI feature, Meal Pad sends Google the information that task needs. Depending on the feature, that may include, for example, recipes, photos you ask it to read, chat messages, your shopping list, cooking preferences, loved recipes, your meal plan, ratings (Loved, Fine, Never again), and the allergies and diets of your household and guests, guest numbers and event notes. To make meal images, Meal Pad sends a recipe’s name and main ingredients.</p>
+<p><strong>What may be sent.</strong> When you use an AI feature, Meal Pad sends Google the information that task needs. Depending on the feature, that may include, for example, recipes, photos you ask it to read, the dish you ask for, recipe step text to read aloud, chat messages, your shopping list, cooking preferences, loved recipes, your meal plan, ratings (Loved, Fine, Never again), and the allergies and diets of your household and guests, guest numbers and event notes. To make meal images, Meal Pad sends a recipe’s name and main ingredients.</p>
 <p><strong>How Google handles it.</strong> Under Google’s current terms for paid Gemini API use, Google says it doesn’t use prompts or responses to improve its products, and it may log them for a limited period to detect misuse and for legal reasons. Google’s terms may change; you can read them at <a href="https://ai.google.dev/gemini-api/terms">ai.google.dev/gemini-api/terms</a>.</p>
 <p><strong>Outside Australia.</strong> Google may process this information outside Australia, for example in the United States and other countries where Google operates. Where the Privacy Act applies to that disclosure, we take reasonable steps, for example relying on Google’s contractual terms for paid API use.</p>
-<p><strong>Your consent.</strong> Before Meal Pad first sends your content to Gemini, it asks you to allow it. If you choose Not now, nothing is sent and those AI features won’t work. Automatic meal images are made without this step, because they use only a recipe’s name and main ingredients. Meal Pad relies on AI for most of what it does. You can withdraw your consent at any time by tapping Stop using AI in Profile, by deleting your account (Profile → Delete account) or by emailing <a href="mailto:hello@hiartie.io">hello@hiartie.io</a>. Once you withdraw, Meal Pad stops sending your content to Gemini. Features that need AI stop working for you, and the rest of the app keeps working. Withdrawing can’t recall information Google has already received. Allergies, diets and other preferences belong to your household, so they stay with it and can still be sent to Gemini when other members use AI, until the household owner removes them.</p>
+<p><strong>Your consent.</strong> Before Meal Pad first sends your content to Gemini, it asks you to allow it. If you choose Not now, nothing is sent and those AI features won’t work. Automatic meal images are made without this step, because they use only a recipe’s name and main ingredients. Meal Pad relies on AI for most of what it does. You can withdraw your consent at any time by tapping Stop using AI in Profile, by deleting your account (Profile → Delete account) or by emailing <a href="mailto:hello@hiartie.io">hello@hiartie.io</a>. Once you withdraw, Meal Pad stops sending your content to Gemini. Features that need AI stop working for you, recipe steps are read by your phone’s own voice, and the rest of the app keeps working. Withdrawing can’t recall information Google has already received. Allergies, diets and other preferences belong to your household, so they stay with it and can still be sent to Gemini when other members use AI, until the household owner removes them.</p>
 <h3>Automated checks and suggestions</h3>
 <p>Meal Pad uses computer programs, some of them AI, to make or help make decisions within the app without a person reviewing each one. For example:</p>
 <ul>
 <li><strong>Allergy and diet checks:</strong> Meal Pad automatically checks recipes from every source against the allergies and diets saved for your household (and your guests, for events) and may hide, change or flag a recipe that might not fit.</li>
 <li><strong>Recipe suggestions:</strong> Meal Pad may choose and rank the recipes it shows you, for example using your preferences, loved recipes, cooking time, budget and shopping list.</li>
 <li><strong>Fill my week:</strong> when the household owner asks, Meal Pad picks dinners for empty cooking nights from saved recipes and, if there aren’t enough, has Gemini write new ones. Recipes that clash with the household’s allergies, diets or dislikes are left out.</li>
+<li><strong>Ask for a dish:</strong> when any household member asks for a dish, Gemini writes recipes for it, and Meal Pad checks each one against the household’s allergies, diets and dislikes before saving it. Ideas that clash are left out. If the dish is usually made with one of those allergens, or doesn’t fit a diet, Meal Pad asks before making a version without it.</li>
 <li><strong>Ratings:</strong> a meal rated Never again isn’t suggested again; Loved meals are suggested more often.</li>
 <li><strong>Sunday prep:</strong> Gemini puts the week’s breakfasts and lunches into one prep session and an order of steps.</li>
 <li><strong>Flags and estimates:</strong> Meal Pad may flag things such as possibly missing ingredients, or show estimated time, cost and protein.</li>
 </ul>
-<p>The kinds of personal information these use include your cooking preferences, allergies and diets, household and guest information, loved recipes, meal plan and ratings, and shopping list. We don’t expect these decisions to significantly affect your rights or interests, but because they use health information we describe them here. You can change your details in the app at any time, or contact us if you think a check got something wrong.</p>
+<p>The kinds of personal information these use include the dishes you ask for, your cooking preferences, allergies and diets, household and guest information, loved recipes, meal plan and ratings, and shopping list. We don’t expect these decisions to significantly affect your rights or interests, but because they use health information we describe them here. You can change your details in the app at any time, or contact us if you think a check got something wrong.</p>
 <p class="note">Allergy and diet checks may miss things, for example an ingredient that isn’t listed, traces in a product, or an AI mistake. Every recipe is checked against your allergies and diets. Always check labels, and ask about ingredients when eating out.</p>
 <h3>Who we may share it with</h3>
 <ul>
-<li><strong>People in your household</strong> can see and edit shared household information, for example the plan, list, recipes, events, allergies and diets, and see members’ names and email addresses. Your chat with the assistant is private to you.</li>
+<li><strong>People in your household</strong> can see and edit shared household information, for example the plan, list, recipes, events, allergies and diets, and see members’ names and email addresses. Recipes a member saves from asking for a dish are shared with the household. Your chat with the assistant is private to you.</li>
 <li><strong>Service providers</strong> who help us run Meal Pad, for example Supabase (database, storage and sign-in), Google (Gemini AI, Sign in with Google if you use it, and Android notifications), Apple (Sign in with Apple if you use it, and iPhone notifications), Expo (app builds, updates and notifications), GitHub and Cloudflare (this website), and the App Store and Google Play.</li>
 <li><strong>Others where the law requires or allows it</strong>, for example to protect someone’s safety, or as part of a sale or restructure of our business.</li>
 </ul>
@@ -105,6 +108,8 @@
 </ul>
 <h3>Children</h3>
 <p>Meal Pad accounts are for people 18 and over, and Meal Pad isn’t directed at children. People under 18 shouldn’t create an account or join a household. Adults may enter a child’s allergies and diets to plan meals for their household or for guests; we handle that information as described in this policy. We don’t knowingly collect personal information from account holders under 18. If we learn that someone under 18 has an account, we may close it and delete its information.</p>
+<h3 id="bot">How Meal Pad reads recipe pages</h3>
+<p>This section is for website owners. When a Meal Pad user pastes a link to a recipe, Meal Pad’s server fetches that one page, once, identifying itself as MealPad with a link to this section. It doesn’t crawl other pages, it follows robots.txt, and it doesn’t get around logins, paywalls or bot checks. Meal Pad keeps the recipe’s details, writes the method in its own words, makes its own image, and shows “Adapted from” your site with a link to the original. To ask us to stop reading your site or to remove a recipe, email <a href="mailto:hello@hiartie.io">hello@hiartie.io</a>.</p>
 <h3>Changes to this policy</h3>
 <p>We may change this policy from time to time. We’ll post the updated version here with a new date, and where we consider a change significant we aim to let you know in the app.</p>
 <h3>Complaints</h3>
