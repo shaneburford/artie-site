@@ -19,6 +19,6 @@ Live on main since 3f6d215:
 - 404.html redirects /mealpad/join/{code} to /mealpad/join/, so the code never stays in the URL or reaches analytics. Keep this.
 
 Parked until the store release:
-- Put real App Store / Google Play links on mealpad/join/ (now "coming soon").
+- Put real App Store / Google Play links on mealpad/join/ (now "coming soon"). At the same time, remove the "Testing Meal Pad? ..." line under the lede (added 6a4b8c6).
 - Meal Pad Terms page. It needs a lawyer, so don't draft one as final.
 - Re-render the Meal Pad screenshots once the roles/V6 build ships. The daily design check, trig_01DwVBS7vKCertJ3e9ojxgJX, is waiting on this.
